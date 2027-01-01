@@ -24,7 +24,7 @@ class DownloadManager implements Runnable{
 }
 
 class RailwayReservation {
-   
+    int tickets = 1;
 
     synchronized void bookTicket(String name) {
         if (tickets > 0) {
